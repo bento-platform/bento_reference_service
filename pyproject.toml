@@ -8,7 +8,7 @@ requires-python = ">=3.12.0"
 
 [tool.poetry]
 name = "bento_reference_service"
-version = "0.7.7"
+version = "0.7.8"
 description = "Reference data (genomes & annotations) service for the Bento platform."
 authors = [
     "David Lougheed <david.lougheed@mail.mcgill.ca>",
@@ -29,27 +29,27 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = ">=3.12.0,<3.15"
-fastapi = {extras = ["all"], version = "^0.163.1"}
-pydantic = "^2.14.0"
-bento-lib = {extras = ["fastapi"], version = "^18.2.0"}
+fastapi = {extras = ["all"], version = "^0.168.1"}
+pydantic = "^2.14.4"
+bento-lib = {extras = ["fastapi"], version = "^18.5.0"}
 aiofiles = "~25.1.0"
 pysam = "~0.24.1"
-jsonschema = "^4.23.0"
-pydantic-settings = "^2.1.0"
+jsonschema = "^4.26.0"
+pydantic-settings = "^2.16.4"
 asyncpg = "^0.32.0"
 structlog = "^26.1.0"
-orjson = "^3.11.8"
+orjson = "^3.13.0"
 
 [tool.poetry.group.dev.dependencies]
 aiointercept = "^1.0.0"
-coverage = "^7.6.1"
-debugpy = "^1.8.17"
-httpx2 = "^2.3.0"
-pytest = "^9.0.1"
-pytest-asyncio = "^1.0.0"
-pytest-cov = "^7.0.0"
+coverage = "^7.18.0"
+debugpy = "^1.8.22"
+httpx2 = "^2.18.1"
+pytest = "^9.2.0"
+pytest-asyncio = "^1.5.0"
+pytest-cov = "^7.1.0"
 fasta-checksum-utils = "^0.6.0"
-ruff = "^0.17.5"
+ruff = "^0.17.7"
 
 [tool.ruff]
 line-length = 120
